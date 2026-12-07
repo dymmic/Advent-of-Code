@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "cipbGXqQDM8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Julian\\Desktop\\Git Repos\\Advent-of-Code\\2015\\01\\F#\\F#\\F#.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Julian\\.nuget\\packages\\fsharp.core\\11.0.101\\fsharp.core.11.0.101.nupkg.sha512"
+  ],
+  "logs": []
+}

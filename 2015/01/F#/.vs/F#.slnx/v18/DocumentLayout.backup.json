@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Julian\\Desktop\\Git Repos\\Advent-of-Code\\2015\\01\\F#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{819B727E-6598-4655-A262-52E79EB99333}|F#\\F#.fsproj|c:\\users\\julian\\desktop\\git repos\\advent-of-code\\2015\\01\\f#\\f#\\program.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}",
+      "RelativeMoniker": "D:0:0:{819B727E-6598-4655-A262-52E79EB99333}|F#\\F#.fsproj|solutionrelative:f#\\program.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.fs",
+              "DocumentMoniker": "C:\\Users\\Julian\\Desktop\\Git Repos\\Advent-of-Code\\2015\\01\\F#\\F#\\Program.fs",
+              "RelativeDocumentMoniker": "F#\\Program.fs",
+              "ToolTip": "C:\\Users\\Julian\\Desktop\\Git Repos\\Advent-of-Code\\2015\\01\\F#\\F#\\Program.fs",
+              "RelativeToolTip": "F#\\Program.fs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-07T22:42:30.088Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

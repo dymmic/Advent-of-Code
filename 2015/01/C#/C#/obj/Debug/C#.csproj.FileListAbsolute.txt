@@ -1,0 +1,7 @@
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\C#\C#\bin\Debug\C#.exe.config
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\C#\C#\bin\Debug\C#.exe
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\C#\C#\bin\Debug\C#.pdb
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\C#\C#\obj\Debug\C#.csproj.AssemblyReference.cache
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\C#\C#\obj\Debug\C#.csproj.CoreCompileInputs.cache
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\C#\C#\obj\Debug\C#.exe
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\C#\C#\obj\Debug\C#.pdb

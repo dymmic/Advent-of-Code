@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Julian\\Desktop\\Git Repos\\Advent-of-Code\\2015\\01\\TypeScript\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B084264-515B-A99E-DE6B-3D582F282D90}|TypeScript\\TypeScript.esproj|c:\\users\\julian\\desktop\\git repos\\advent-of-code\\2015\\01\\typescript\\typescript\\app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{2B084264-515B-A99E-DE6B-3D582F282D90}|TypeScript\\TypeScript.esproj|solutionrelative:typescript\\app.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "app.ts",
+              "DocumentMoniker": "C:\\Users\\Julian\\Desktop\\Git Repos\\Advent-of-Code\\2015\\01\\TypeScript\\TypeScript\\app.ts",
+              "RelativeDocumentMoniker": "TypeScript\\app.ts",
+              "ToolTip": "C:\\Users\\Julian\\Desktop\\Git Repos\\Advent-of-Code\\2015\\01\\TypeScript\\TypeScript\\app.ts",
+              "RelativeToolTip": "TypeScript\\app.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-12-07T22:41:34.3Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

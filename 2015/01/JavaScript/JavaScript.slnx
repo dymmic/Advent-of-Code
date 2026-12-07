@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="JavaScript/JavaScript.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>

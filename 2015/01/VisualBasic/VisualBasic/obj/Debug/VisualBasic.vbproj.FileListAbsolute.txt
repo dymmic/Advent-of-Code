@@ -1,0 +1,11 @@
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\VisualBasic\VisualBasic\bin\Debug\VisualBasic.exe.config
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\VisualBasic\VisualBasic\bin\Debug\VisualBasic.exe
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\VisualBasic\VisualBasic\bin\Debug\VisualBasic.pdb
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\VisualBasic\VisualBasic\bin\Debug\VisualBasic.xml
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\VisualBasic\VisualBasic\obj\Debug\VisualBasic.vbproj.AssemblyReference.cache
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\VisualBasic\VisualBasic\obj\Debug\VisualBasic.Resources.resources
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\VisualBasic\VisualBasic\obj\Debug\VisualBasic.vbproj.GenerateResource.cache
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\VisualBasic\VisualBasic\obj\Debug\VisualBasic.vbproj.CoreCompileInputs.cache
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\VisualBasic\VisualBasic\obj\Debug\VisualBasic.exe
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\VisualBasic\VisualBasic\obj\Debug\VisualBasic.xml
+C:\Users\Julian\Desktop\Git Repos\Advent-of-Code\2015\01\VisualBasic\VisualBasic\obj\Debug\VisualBasic.pdb
