@@ -1,6 +1,0 @@
-<Solution>
-  <Project Path="TypeScript/TypeScript.esproj">
-    <Build />
-    <Deploy />
-  </Project>
-</Solution>
